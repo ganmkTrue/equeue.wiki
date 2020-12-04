@@ -1,4 +1,4 @@
-*** <br/>
+***   <br/>
 > *bin* <br/>
 > >  *Debug* <br/>
 > > >  *netstandard2.0* <br/>
@@ -6,7 +6,7 @@
 > > > >  EQueue.dll <br/>
 > > > >  EQueue.pdb <br/>
 
- *** <br/>
+ ***   <br/>
 > *Broker* <br/>
 > > BatchMessageLogRecord.cs <br/>
 > > BrokerController.cs <br/> 
@@ -31,6 +31,9 @@
 > > >  GetConsumerListService.cs <br/>
 > > >  GetTopicConsumeInfoListService.cs <br/>
 > > >  ProducerManager.cs <br/>
+
+***
+
 > >  *DeleteMessageStrategies* <br/>
 > > >  DeleteMessageByCountStrategy.cs <br/>
 > > >  DeleteMessageByTimeStrategy.cs <br/> 
@@ -38,9 +41,15 @@
 > >  *Exceptions* <br/>
 > > >  BrokerCleanningException.cs <br/>
 > > >  QueueNotExistException.cs <br/>
+
+***
+
 > >  *LongPolling* <br/>
 > > >  PullRequest.cs <br/>
 > > >  SuspendedPullRequestManager.cs <br/> 
+
+***
+
 > >  *RequestHandlers* <br/>
 > > >  BatchSendMessageRequestHandler.cs <br/>
 > > >  ConsumerHeartbeatRequestHandler.cs <br/>
@@ -49,6 +58,9 @@
 > > >  PullMessageRequestHandler.cs <br/>
 > > >  SendMessageRequestHandler.cs <br/>
 > > >  UpdateQueueConsumeOffsetRequestHandler.cs <br/>
+
+***
+
 > > >  *Admin* <br/>
 > > > >  AddQueueRequestHandler.cs <br/>
 > > > >  CreateTopicRequestHandler.cs <br/>
