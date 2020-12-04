@@ -6,4 +6,3 @@ Welcome to the equeue wiki!
 * QuickStart.ConsumerClient
 # Visual interface
 *  EQueue.AdminWeb
-*  
