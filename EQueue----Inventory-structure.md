@@ -1,236 +1,211 @@
-***   <br/>
+ *** <br/>
 > *bin* <br/>
 > >  *Debug* <br/>
 > > >  *netstandard2.0* <br/>
-> > > >  EQueue.deps.json <br/>
-> > > >  EQueue.dll <br/>
-> > > >  EQueue.pdb <br/>
+> > > >  EQueue.deps <br/>
+> > > >  EQueue <br/>
+> > > >  EQueue <br/>
 
- ***   <br/>
+ *** <br/>
 > *Broker* <br/>
-> > BatchMessageLogRecord.cs <br/>
-> > BrokerController.cs <br/> 
-> > BrokerSetting.cs <br/>
-> > BufferLogRecord.cs <br/>
-> > DefaultConsumeOffsetStore.cs <br/>
-> > DefaultMessageStore.cs <br/>
-> > DefaultQueueStore.cs <br/>
-> > DefaultTpsStatisticService.cs <br/>
-> > Extensions.cs <br/>
-> > IConsumeOffsetStore.cs <br/>
-> > IMessageStore.cs <br/>
-> > IQueueStore.cs <br/>
-> > ITpsStatisticService.cs <br/>
-> > MessageLogRecord.cs <br/>
-> > Queue.cs <br/>
-> > QueueLogRecord.cs <br/>
+> > BatchMessageLogRecord <br/>
+> > BrokerController <br/>
+> > BrokerSetting <br/> 
+> > BufferLogRecord <br/>
+> > DefaultConsumeOffsetStore <br/>
+> > DefaultMessageStore <br/>
+> > DefaultQueueStore <br/>
+> > DefaultTpsStatisticService <br/>
+> > Extensions <br/>
+> > IConsumeOffsetStore <br/>
+> > IMessageStore <br/>
+> > IQueueStore <br/>
+> > ITpsStatisticService <br/>
+> > MessageLogRecord <br/>
+> > Queue <br/>
+> > QueueLogRecord <br/>
 > >  *Client* <br/>
-> > >  ClientHeartbeatInfo.cs <br/>
-> > >  ConsumerGroup.cs <br/> 
-> > >  ConsumerManager.cs <br/>
-> > >  GetConsumerListService.cs <br/>
-> > >  GetTopicConsumeInfoListService.cs <br/>
-> > >  ProducerManager.cs <br/>
-
-***
-
+> > >  ClientHeartbeatInfo <br/>
+> > >  ConsumerGroup <br/>
+> > >  ConsumerManager <br/>
+> > >  GetConsumerListService <br/> 
+> > >  GetTopicConsumeInfoListService <br/>
+> > >  ProducerManager <br/>
 > >  *DeleteMessageStrategies* <br/>
-> > >  DeleteMessageByCountStrategy.cs <br/>
-> > >  DeleteMessageByTimeStrategy.cs <br/> 
-> > >  IDeleteMessageStrategy.cs <br/>
-> >  *Exceptions* <br/>
-> > >  BrokerCleanningException.cs <br/>
-> > >  QueueNotExistException.cs <br/>
-
-***
-
+> > >  DeleteMessageByCountStrategy <br/>
+> > >  DeleteMessageByTimeStrategy <br/>
+> > >  IDeleteMessageStrategy <br/>
+> >  *Exceptions* <br/> 
+> > >  BrokerCleanningException <br/>
+> > >  QueueNotExistException <br/>
 > >  *LongPolling* <br/>
-> > >  PullRequest.cs <br/>
-> > >  SuspendedPullRequestManager.cs <br/> 
-
-***
-
+> > >  PullRequest <br/>
+> > >  SuspendedPullRequestManager <br/>
 > >  *RequestHandlers* <br/>
-> > >  BatchSendMessageRequestHandler.cs <br/>
-> > >  ConsumerHeartbeatRequestHandler.cs <br/>
-> > >  GetConsumerIdsForTopicRequestHandler.cs <br/>
-> > >  ProducerHeartbeatRequestHandler.cs <br/>
-> > >  PullMessageRequestHandler.cs <br/>
-> > >  SendMessageRequestHandler.cs <br/>
-> > >  UpdateQueueConsumeOffsetRequestHandler.cs <br/>
-
-***
-
+> > >  BatchSendMessageRequestHandler <br/>
+> > >  ConsumerHeartbeatRequestHandler <br/>
+> > >  GetConsumerIdsForTopicRequestHandler <br/>
+> > >  ProducerHeartbeatRequestHandler <br/>
+> > >  PullMessageRequestHandler <br/>
+> > >  SendMessageRequestHandler <br/>
+> > >  UpdateQueueConsumeOffsetRequestHandler <br/> 
 > > >  *Admin* <br/>
-> > > >  AddQueueRequestHandler.cs <br/>
-> > > >  CreateTopicRequestHandler.cs <br/>
-> > > >  DeleteConsumerGroupRequestHandler.cs <br/>
-> > > >  DeleteQueueRequestHandler.cs <br/>
-> > > >  DeleteTopicRequestHandler.cs <br/>
-> > > >  GetBrokerLatestSendMessagesRequestHandler.cs <br/>
-> > > >  GetBrokerStatisticInfoRequestHandler.cs <br/> 
-> > > >  GetConsumerListRequestHandler.cs <br/>
-> > > >  GetMessageDetailByQueueOffsetRequestHandler.cs <br/>
-> > > >  GetMessageDetailRequestHandler.cs <br/>
-> > > >  GetProducerListRequestHandler.cs <br/>
-> > > >  GetTopicConsumeInfoRequestHandler.cs <br/>
-> > > >  GetTopicQueueInfoRequestHandler.cs <br/>
-> > > >  SetQueueConsumerVisibleRequestHandler.cs <br/>
-> > > >  SetQueueNextConsumeOffsetRequestHandler.cs <br/>
-> > > >  SetQueueProducerVisibleRequestHandler.cs <br/>
+> > > >  AddQueueRequestHandler <br/>
+> > > >  CreateTopicRequestHandler <br/>
+> > > >  DeleteConsumerGroupRequestHandler <br/>
+> > > >  DeleteQueueRequestHandler <br/>
+> > > >  DeleteTopicRequestHandler <br/>
+> > > >  GetBrokerLatestSendMessagesRequestHandler <br/>
+> > > >  GetBrokerStatisticInfoRequestHandler <br/>
+> > > >  GetConsumerListRequestHandler <br/>
+> > > >  GetMessageDetailByQueueOffsetRequestHandler <br/>
+> > > >  GetMessageDetailRequestHandler <br/>
+> > > >  GetProducerListRequestHandler <br/>
+> > > >  GetTopicConsumeInfoRequestHandler <br/>
+> > > >  GetTopicQueueInfoRequestHandler <br/>
+> > > >  SetQueueConsumerVisibleRequestHandler <br/>
+> > > >  SetQueueNextConsumeOffsetRequestHandler <br/> 
+> > > >  SetQueueProducerVisibleRequestHandler <br/>
 
  *** <br/>
-> *Clients* <br/> 
-> > BrokerConnection.cs <br/>
-> > ClientService.cs <br/>
-> > ClientSetting.cs <br/>
+> *Clients* <br/>
+> > BrokerConnection <br/>
+> > ClientService <br/>
+> > ClientSetting <br/>
 > >  *Consumers* <br/>
-> > >  AverageAllocateMessageQueueStrategy.cs <br/>
-> > >  CommitConsumeOffsetService.cs <br/>
-> > >  Consumer.cs <br/>
-> > >  ConsumerSetting.cs <br/> 
-> > >  ConsumingMessage.cs <br/>
-> > >  IAllocateMessageQueueStrategy.cs <br/>
-> > >  IMessageContext.cs <br/>
-> > >  IMessageHandler.cs <br/>
-> > >  MessageContext.cs <br/>
-> > >  MessageHandleMode.cs <br/>
-> > >  ProcessQueue.cs <br/>
-> > >  PullMessageService.cs <br/>
-> > >  PullRequest.cs <br/>
-> > >  RebalanceService.cs <br/>
+> > >  AverageAllocateMessageQueueStrategy <br/>
+> > >  MessageContext <br/>
+> > >  MessageHandleMode <br/>
+> > >  ProcessQueue <br/>
+> > >  PullMessageService <br/>
+> > >  PullRequest <br/>
+> > >  RebalanceService <br/>
 > >  *Producers* <br/>
-> > >  BatchSendResult.cs <br/>
-> > >  IQueueSelector.cs <br/>
-> > >  Producer.cs <br/>
-> > >  ProducerSetting.cs <br/> 
-> > >  QueueAverageSelector.cs <br/>
-> > >  QueueHashSelector.cs <br/>
-> > >  SendResult.cs <br/>
-> > >  SendStatus.cs <br/>
+> > >  BatchSendResult <br/>
+> > >  IQueueSelector <br/>
+> > >  Producer <br/>
+> > >  ProducerSetting <br/> 
+> > >  QueueAverageSelector <br/> 
+> > >  QueueHashSelector <br/> 
+> > >  SendResult <br/> 
+> > >  SendStatus <br/> 
 
  *** <br/>
-> *NameServer* <br/>
-> > BrokerRequestService.cs <br/>
-> > ClusterManager.cs <br/>
-> > NameServerController.cs <br/>
-> > NameServerSetting.cs <br/>
-> >  *Configurations* <br/>
-> > >  ConfigurationExtensions.cs <br/>
+> > >  ConfigurationExtensions <br/>
 > >  *RequestHandlers* <br/>
-> > >  AddQueueForClusterRequestHandler.cs <br/>
-> > >  CreateTopicForClusterRequestHandler.cs <br/>
-> > >  DeleteConsumerGroupForClusterRequestHandler.cs <br/> 
-> > >  DeleteQueueForClusterRequestHandler.cs <br/>
-> > >  DeleteTopicForClusterRequestHandler.cs <br/>
-> > >  GetAllClustersRequestHandler.cs <br/>
-> > >  GetClusterBrokersRequestHandler.cs <br/>
-> > >  GetClusterBrokerStatusInfoListRequestHandler.cs <br/>
-> > >  GetConsumerListRequestHandler.cs <br/>
-> > >  GetProducerListRequestHandler.cs <br/>
-> > >  GetTopicAccumulateInfoListRequestHandler.cs <br/>
-> > >  GetTopicConsumeInfoRequestHandler.cs <br/>
-> > >  GetTopicQueueInfoRequestHandler.cs <br/>
-> > >  GetTopicRouteInfoRequestHandler.cs <br/>
-> > >  RegisterBrokerRequestHandler.cs <br/>
-> > >  SetQueueConsumerVisibleForClusterRequestHandler.cs <br/>
-> > >  SetQueueNextConsumeOffsetForClusterRequestHandler.cs <br/>
-> > >  SetQueueProducerVisibleForClusterRequestHandler.cs <br/>
-> > >  UnregisterBrokerRequestHandler.cs <br/>
+> > >  AddQueueForClusterRequestHandler <br/>
+> > >  CreateTopicForClusterRequestHandler <br/>
+> > >  DeleteConsumerGroupForClusterRequestHandler <br/>
+> > >  DeleteQueueForClusterRequestHandler <br/>
+> > >  DeleteTopicForClusterRequestHandler <br/>
+> > >  GetAllClustersRequestHandler <br/>
+> > >  GetClusterBrokersRequestHandler <br/>
+> > >  GetClusterBrokerStatusInfoListRequestHandler <br/>
+> > >  GetConsumerListRequestHandler <br/>
+> > >  GetProducerListRequestHandler <br/>
+> > >  GetTopicAccumulateInfoListRequestHandler <br/>
+> > >  GetTopicConsumeInfoRequestHandler <br/>
+> > >  GetTopicQueueInfoRequestHandler <br/>
+> > >  GetTopicRouteInfoRequestHandler <br/>
+> > >  RegisterBrokerRequestHandler <br/>
+> > >  SetQueueConsumerVisibleForClusterRequestHandler <br/>
+> > >  SetQueueNextConsumeOffsetForClusterRequestHandler <br/>
+> > >  SetQueueProducerVisibleForClusterRequestHandler <br/>
+> > >  UnregisterBrokerRequestHandler <br/>
 
  *** <br/>
 > *obj* <br/>
-> > EQueue.csproj.nuget.dgspec.json <br/>
-> > EQueue.csproj.nuget.g.props <br/>
-> > EQueue.csproj.nuget.g.targets <br/> 
-> > project.assets.json <br/>
-> > project.nuget.cache <br/>
+> > EQueue.csproj.nuget.dgspec <br/>
+> > EQueue.csproj.nuget.g <br/>
+> > EQueue.csproj.nuget.g <br/>
+> > project.assets <br/>
+> > project.nuget <br/> 
 > >  *Debug* <br/>
 > > >  *netstandard2.0* <br/>
-> > > >  .NETStandard,Version=v2.0.AssemblyAttributes.cs <br/>
-> > > >  EQueue.AssemblyInfo.cs <br/>
-> > > >  EQueue.AssemblyInfoInputs.cache <br/> 
-> > > >  EQueue.assets.cache <br/>
-> > > >  EQueue.csproj.CoreCompileInputs.cache <br/>
-> > > >  EQueue.csproj.FileListAbsolute.txt <br/>
-> > > >  EQueue.csprojAssemblyReference.cache <br/>
-> > > >  EQueue.dll <br/> 
-> > > >  EQueue.pdb <br/>
+> > > >  .NETStandard,Version=v2.0.AssemblyAttributes <br/>
+> > > >  EQueue.AssemblyInfo <br/>
+> > > >  EQueue.AssemblyInfoInputs <br/>
+> > > >  EQueue.assets <br/>
+> > > >  EQueue.csproj.CoreCompileInputs <br/>
+> > > >  EQueue.csproj.FileListAbsolute <br/>
+> > > >  EQueue.csprojAssemblyReference <br/>
+> > > >  EQueue <br/>
+> > > >  EQueue <br/>
 
  *** <br/>
 > *Protocols* <br/>
-> > BatchMessageItemResult.cs <br/>
-> > BatchMessageStoreResult.cs <br/>
-> > ConsumeFromWhere.cs <br/>
-> > Message.cs <br/>
-> > MessageQueue.cs <br/>
-> > MessageQueueEx.cs <br/>
-> > MessageStoreResult.cs <br/> 
-> > PullStatus.cs <br/>
-> > QueueMessage.cs <br/>
-> > ResponseCode.cs <br/>
+> > BatchMessageItemResult <br/>
+> > BatchMessageStoreResult <br/>
+> > ConsumeFromWhere <br/>
+> > Message <br/>
+> > MessageQueue <br/>
+> > MessageQueueEx <br/>
+> > MessageStoreResult <br/>
+> > PullStatus <br/>
+> > QueueMessage <br/>
+> > ResponseCode <br/>
 > >  *Brokers* <br/>
-> > >  BrokerInfo.cs <br/>
-> > >  BrokerRequestCode.cs <br/>
-> > >  BrokerRole.cs <br/>
-> > >  BrokerStatisticInfo.cs <br/>
-> > >  ConsumerHeartbeatData.cs <br/>
-> > >  ConsumerInfo.cs <br/>
-> > >  QueueKey.cs <br/>
-> > >  TopicConsumeInfo.cs <br/>
-> > >  TopicQueueInfo.cs <br/>
+> > >  BrokerInfo <br/>
+> > >  BrokerRequestCode <br/> 
+> > >  BrokerRole <br/>
+> > >  BrokerStatisticInfo <br/>
+> > >  ConsumerHeartbeatData <br/>
+> > >  ConsumerInfo <br/>
+> > >  QueueKey <br/>
+> > >  TopicConsumeInfo <br/>
+> > >  TopicQueueInfo <br/>
 > > >  *Requests* <br/>
-> > > >  AddQueueRequest.cs <br/>
-> > > >  BatchSendMessageRequest.cs <br/> 
-> > > >  CreateTopicRequest.cs <br/>
-> > > >  DeleteConsumerGroupRequest.cs <br/>
-> > > >  DeleteQueueRequest.cs <br/>
-> > > >  DeleteTopicRequest.cs <br/>
-> > > >  GetConsumerIdsForTopicRequest.cs <br/>
-> > > >  GetConsumerListRequest.cs <br/>
-> > > >  GetMessageDetailByQueueOffsetRequest.cs <br/>
-> > > >  GetMessageDetailRequest.cs <br/>
-> > > >  GetTopicConsumeInfoRequest.cs <br/>
-> > > >  GetTopicQueueInfoRequest.cs <br/>
-> > > >  PullMessageRequest.cs <br/>
-> > > >  SendMessageRequest.cs <br/> 
-> > > >  SetQueueConsumerVisibleRequest.cs <br/>
-> > > >  SetQueueNextConsumeOffsetRequest.cs <br/>
-> > > >  SetQueueProducerVisibleRequest.cs <br/>
-> > > >  UpdateQueueOffsetRequest.cs <br/>
+> > > >  AddQueueRequest <br/> 
+> > > >  BatchSendMessageRequest <br/>
+> > > >  CreateTopicRequest <br/>
+> > > >  DeleteConsumerGroupRequest <br/>
+> > > >  DeleteQueueRequest <br/>
+> > > >  DeleteTopicRequest <br/>
+> > > >  GetConsumerIdsForTopicRequest <br/> 
+> > > >  GetConsumerListRequest <br/>
+> > > >  GetMessageDetailByQueueOffsetRequest <br/>
+> > > >  GetMessageDetailRequest <br/>
+> > > >  GetTopicConsumeInfoRequest <br/>
+> > > >  GetTopicQueueInfoRequest <br/>
+> > > >  PullMessageRequest <br/>
+> > > >  SendMessageRequest <br/>
+> > > >  SetQueueConsumerVisibleRequest <br/>
+> > > >  SetQueueNextConsumeOffsetRequest <br/>
+> > > >  SetQueueProducerVisibleRequest <br/>
+> > > >  UpdateQueueOffsetRequest <br/>
 > >  *NameServers* <br/>
-> > >  BrokerConsumerListInfo.cs <br/>
-> > >  BrokerProducerListInfo.cs <br/>
-> > >  BrokerStatusInfo.cs <br/>
-> > >  BrokerTopicConsumeInfo.cs <br/>
-> > >  BrokerTopicQueueInfo.cs <br/>
-> > >  ClientRole.cs <br/>
-> > >  NameServerRequestCode.cs <br/>
-> > >  TopicAccumulateInfo.cs <br/> 
-> > >  TopicRouteInfo.cs <br/>
+> > >  BrokerConsumerListInfo <br/>
+> > >  BrokerProducerListInfo <br/>
+> > >  BrokerStatusInfo <br/>
+> > >  BrokerTopicConsumeInfo <br/>
+> > >  BrokerTopicQueueInfo <br/>
+> > >  ClientRole <br/>
+> > >  NameServerRequestCode <br/>
+> > >  TopicAccumulateInfo <br/> 
+> > >  TopicRouteInfo <br/>
 > > >  *Requests* <br/>
-> > > >  AddQueueForClusterRequest.cs <br/>
-> > > >  BrokerRegistrationRequest.cs <br/>
-> > > >  BrokerUnRegistrationRequest.cs <br/>
-> > > >  CreateTopicForClusterRequest.cs <br/>
-> > > >  DeleteConsumerGroupForClusterRequest.cs <br/>
-> > > >  DeleteQueueForClusterRequest.cs <br/>
-> > > >  DeleteTopicForClusterRequest.cs <br/>
-> > > >  GetClusterBrokersRequest.cs <br/>
-> > > >  GetConsumerListRequest.cs <br/>
-> > > >  GetProducerListRequest.cs <br/>
-> > > >  GetTopicAccumulateInfoListRequest.cs <br/>
-> > > >  GetTopicConsumeInfoRequest.cs <br/>
-> > > >  GetTopicQueueInfoRequest.cs <br/>
-> > > >  GetTopicRouteInfoRequest.cs <br/>
-> > > >  SetQueueConsumerVisibleForClusterRequest.cs <br/>
-> > > >  SetQueueNextConsumeOffsetForClusterRequest.cs <br/>
-> > > >  SetQueueProducerVisibleForClusterRequest.cs <br/>
+> > > >  AddQueueForClusterRequest <br/>
+> > > >  BrokerRegistrationRequest <br/>
+> > > >  BrokerUnRegistrationRequest <br/>
+> > > >  CreateTopicForClusterRequest <br/>
+> > > >  DeleteConsumerGroupForClusterRequest <br/>
+> > > >  DeleteQueueForClusterRequest <br/>
+> > > >  DeleteTopicForClusterRequest <br/>
+> > > >  GetClusterBrokersRequest <br/>
+> > > >  GetConsumerListRequest <br/>
+> > > >  GetProducerListRequest <br/>
+> > > >  GetTopicAccumulateInfoListRequest <br/>
+> > > >  GetTopicConsumeInfoRequest <br/>
+> > > >  GetTopicQueueInfoRequest <br/>
+> > > >  GetTopicRouteInfoRequest <br/>
+> > > >  SetQueueConsumerVisibleForClusterRequest <br/>
+> > > >  SetQueueNextConsumeOffsetForClusterRequest <br/>
+> > > >  SetQueueProducerVisibleForClusterRequest <br/>
 
  *** <br/>
 > *Utils* <br/>
-> > AsyncLock.cs <br/>
-> > BatchMessageUtils.cs <br/>
-> > MessageIdUtil.cs <br/>
-> > MessageUtils.cs <br/>
-> > RemotingResponseFactory.cs <br/>
+> > AsyncLock <br/>
+> > BatchMessageUtils <br/>
+> > MessageIdUtil <br/>
+> > MessageUtils <br/>
+> > RemotingResponseFactory <br/>
