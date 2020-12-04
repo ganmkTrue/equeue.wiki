@@ -5,3 +5,4 @@ Welcome to the equeue wiki!
 * QuickStart.ProducerClient
 * QuickStart.ConsumerClient
 # Visual interface
+*  EQueue.AdminWeb
